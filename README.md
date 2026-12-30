@@ -15,6 +15,10 @@ pip install Pillow
 python3 image_webp_lite.py --input ./photos --output ./optimized --max-edge 1600 --format webp
 ```
 
+When saving WebP, the tool preserves transparent backgrounds. When saving JPEG, transparent areas are placed on a white background. If an unresized input is already in the requested JPEG or WebP format and re-encoding would produce a larger file, the tool can reuse the original compressed image data after removing metadata. Add `--keep-smaller` to also retain a smaller original JPEG or WebP when it differs from the requested output format (the output extension reflects the retained format). Use output file names and `--json` to see the result; any remaining output that is larger than its input is reported. Use a separate output folder to avoid overwriting input images.
+
+Use `--max-edge 2048` for product detail images that need more zoom detail, or `--max-edge 0` to keep the original dimensions.
+
 ## Lite vs. Full Pro Studio ($19 One-Time)
 
 | Feature | Free Lite (This Repo) | Full Pro Studio ($19) |
