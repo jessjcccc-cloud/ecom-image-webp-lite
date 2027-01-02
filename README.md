@@ -47,3 +47,5 @@ Get the **Full Pro Studio** (one-time payment, lifetime offline use, instant ZIP
 - **Free Interactive Calculator (Zero Backend)**: [Free Shopify & Stripe Fee Calculator](https://jessjcccc-cloud.github.io/tools/shopify-stripe-fee-calculator.html)
 - **In-Depth Offline Guide**: [12 Free Offline Engineering & E-Commerce Guides](https://jessjcccc-cloud.github.io/guides/)
 - **Full 30-Tool Catalog & 4 Free Calculators**: [Jess Dev Tools](https://jessjcccc-cloud.github.io/)
+
+> Selling live on Whatnot too? The free [Whatnot Fee & Live Break Profit Calculator](https://jessjcccc-cloud.github.io/whatnot-fee-calculator/) estimates 2026 tiered commission, processing fees and per-spot break-even in your browser.
